@@ -1,17 +1,20 @@
 # PRD Creator
 
-Claude Code 스킬로 단계별 질문을 통해 PRD(Product Requirements Document) 마크다운 파일을 생성합니다.
+Claude Code 플러그인으로, 단계별 질문을 통해 PRD(Product Requirements Document) 마크다운 파일을 생성합니다.
 
 ## 설치
 
-`skills/prd-creator/SKILL.md` 파일을 Claude Code 스킬 디렉토리에 복사합니다.
+Claude Code에서 이 저장소를 플러그인으로 추가합니다.
 
-```bash
-# macOS / Linux
-cp skills/prd-creator/SKILL.md ~/.claude/skills/prd-creator/SKILL.md
+```
+/plugin marketplace add stepanowon/prd-creator
+/plugin install prd-creator@prd-creator
+```
 
-# Windows
-copy skills\prd-creator\SKILL.md %USERPROFILE%\.claude\skills\prd-creator\SKILL.md
+로컬 경로에서 바로 설치할 수도 있습니다.
+
+```
+/plugin install /path/to/prd-creator
 ```
 
 ## 사용법
@@ -63,6 +66,9 @@ Claude Code에서 스킬을 호출합니다.
 
 ```
 prd-creator/
+├── .claude-plugin/
+│   ├── plugin.json        # 플러그인 매니페스트
+│   └── marketplace.json   # 마켓플레이스 등록 정보
 └── skills/
     └── prd-creator/
         └── SKILL.md
